@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+    font-family: "Nunito Sans";
+}
+
+@theme {
+    --color-dark-mode-element: hsl(209, 23%, 22%);
+    --color-dark-mode-bg: hsl(207, 26%, 17%);
+    --color-light-mode-text: hsl(200, 15%, 8%);
+    --color-light-mode-input: hsl(0, 0%, 50%);
+    --color-light-mode-bg: hsl(0, 0%, 99%);
+    --color-dark-mode-text: hsl(0, 100%, 100%);
+    --color-light-mode-element: hsl(0, 100%, 100%);
+
+
+}
+
+@layer components {
+    .text-body-home {
+        @apply text-[14px]
+    }
+    .text-body-details {
+        @apply text-[16px]
+    }
+    .box-shadow {
+        @apply shadow-md
+    }
+    .rounded-app {
+        @apply rounded-lg
+    }
+    .flag {
+        @apply rounded-t-lg w-full h-64 object-cover
+    }
+}
